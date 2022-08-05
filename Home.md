@@ -7,6 +7,8 @@ The Save Fixer:
 
 Get it [here](https://github.com/r3sus/ds2savefix/releases/tag/0.2).  
 
+Backup your saves before use!
+
 ## X360
 
 [To import save files from x360](https://digiex.net/threads/how-to-configure-a-usb-memory-stick-to-be-used-as-xbox-360-storage-saves-profiles.9240/).  

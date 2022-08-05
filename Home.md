@@ -1,6 +1,4 @@
-Welcome to the ds2savefix wiki!
-
-The Save Fixer: 
+# The Save Fixer
 - single for both games (ds1/2)
 - supports PC and X360
 - removes the NG+ intro  
